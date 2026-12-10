@@ -21,8 +21,9 @@
 
 > **DRAFT proposal** — under discussion on `dev@ossie.apache.org`
 > ([[DISCUSS] Proposal: Action as a concept in the ontology spec](https://lists.apache.org/thread/fdo1lxy0h9p19jm26w256xxfxjtpl9y8)).
-> Not part of `0.3.0.dev0` until the discussion reaches consensus. The JSON schema and
-> validator follow in a separate change.
+> Not part of `0.3.0.dev0` until the discussion reaches consensus. The draft schemas are
+> [`actions.json`](actions.json) and [`binding.json`](binding.json), and
+> `validation/validate.py` runs the checks in Appendix A that need no target schema.
 
 **Status:** Draft.
 **Contributors:** Actions working group: Bei Li, Ankit Tandon, Kurt Stirewalt, Molham Aref,
@@ -790,8 +791,9 @@ appear) no longer applies, since targets only appear in binding profiles.
 
 Contributed by Ryuto, updated to the actions document. The positive fixture is §6: the
 ontology-hosted `people.actions.yaml` with `people.binding.hr_saas.yaml`, and the
-model-hosted `people_hr.actions.yaml` with `people_hr.binding.hr_db_prod.yaml`. Both
-resolve against the People example in `examples/`.
+model-hosted `people_hr.actions.yaml` with `people_hr.binding.hr_db_prod.yaml`. All four
+are in `examples/` and resolve against the People example there. The negative fixtures
+below are cases in `validation/tests/test_actions.py`.
 
 ### B.1 Expected Results
 
